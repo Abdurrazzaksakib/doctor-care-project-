@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="shortcut icon" href="/image/fav-icon.png" type="image/x-icon">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Care | HTML, CSS, & JS Project</title>
+    <!-- google font -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+
+    <!-- tailwind css -->
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <style>
+     :root {
+     --praimary: #00856F;
+     --green-light: #DCE9E2;
+     --green-light-02: #F7F9F9;
+     --brand-beige: #FFFAF1;
+     --brand-green-hover: #00453A;
+     --grrey-hade-line: #212529;
+     /* font family */
+     --primary: "DM Sans", "sans-serif";
+    }
+
+    html{
+        scroll-behavior: smooth;
+    }
+
+    .active{
+        font-weight: bold;
+    }
+    </style>
+
+<!-- remix icon -->
+ <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+
+</head>
+<body class="bg-[var(--green-light-02)] font-[var(--primary)]">
+    <!-- Header Section -->
+     <header id="header" class="bg-[#DCE9E2] text-[var(--praimary)] fixed top-0 right-0 left-0 w-full z-50">
+        <nav class="container mx-auto max-w-screen-xl flex justify-between items-center p-4">
+            <!-- logo -->
+             <div class="text-xl font-bold">
+                <a href="/" class="text-black">Doctor <span class="text-[var(--praimary)]">Care</span></a>
+             </div>
+
+             <!-- menu items -->
+              <ul class="hidden md:flex space-x-8">
+                <li>
+                    <a href="#home" class="hover:text-[var(--brand-green-hover)]">Início</a>
+                </li>
+                <li>
+                    <a href="#services" class="hover:text-[var(--brand-green-hover)]">Serviços</a>
+                </li>
+                <li>
+                    <a href="#about" class="hover:text-[var(--brand-green-hover)]">Sobre</a>
+                </li>
+                <li>
+                    <a href="#contact" class="hover:text-[var(--brand-green-hover)]">Depoimentos</a>
+                </li>
+              </ul>
+
+              <!-- call to action btn -->
+               <div class="hidden md:block">
+                <a
+                id="contact-btn"
+                href="#contact" class="md:w-56 text-[var(--praimary)] hover:text-white border border-[var(--praimary)] px-6 py-2.5 rounded-full hover:bg-[var(--praimary)] transition-all duration-200 md:flex justify-center items-center">Agendar consulta</a>
+               </div>
+
+               <!-- mobile nav bar -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="navbar-burger flex items-center p-3">
+                        <img src="/image/menu-icon.svg" alt="menu icon" class="w-4 h-4 fill-current">
+                    </button>
+                </div>
+        </nav>
+
+        <!-- TODO: mobile menu -->
+         <div id="mobile-menu" class="navbar-menu relative z-50 hidden ">
+            <div class="navbar-backdrop fixed inset-0 bg-[var(--praimary)]">
+            <nav class="fixed top-0 left-0 bottom-0 flex flex-col w-full max-w-sm py-6 px-6 text-white border-r overflow-y-hidden">
+                <div class="flex items-center mb-8">
+                    <a href="/" class=" mr-auto text-2xl  leading-none text-white">Doctor <span class="text-white">Care</span></a>
+                <button id="mobile-menu-close" class="navbar-close p-1 rounded-full bg-white">
+                <img src="./image/close-menu-icon.svg" alt="" class="h-6 w-6 cursor-pointer hover:text-gray-500">
+            </button>
+                </div>
+
+                <div>
+                    <ul class="">
+                        <li class="mb-4">
+                    <a href="#home" class="hover:text-[var(--brand-green-hover)]">Início</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#services" class="hover:text-[var(--brand-green-hover)]">Serviços</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#about" class="hover:text-[var(--brand-green-hover)]">Sobre</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#contact" class="hover:text-[var(--brand-green-hover)]">Depoimentos</a>
+                </li>
+                    </ul>
+                </div>
+                <div class="block md:hidden mt-12">
+                    <a
+                id="contact-btn"
+                href="#contact" class=" bg-white text-[var(--praimary)] hover:text-white border border-[var(--praimary)] px-6 py-2.5 rounded-full hover:bg-[var(--praimary)] transition-all duration-200 md:flex justify-center items-center">Agendar consulta</a>
+                </div>
+            </nav>
+            </div>
+         </div>
+     </header>
+
+
+     <!-- Home section -->
+      <section
+      id="home"
+       class="py-28 bg-[var(--green-light)] flex items-center justify-between gap-8">
+        <div class="container max-w-screen-xl mx-auto px-4 flex md:flex-row flex-col items-center justify-between">
+            <!-- text context -->
+             <div class="w-full md:w-2/3 text-center sm:text-left mb-8 md:mb-0 hero-content">
+                <h2 class="font-bold text-sm text-[var(--praimary)] mb-4">BOAS-VINDAS A DOCTORCARE 👋</h2>
+                <h1 class="font-bold mb-6 md:text-6xl text-4xl text-[#212529]">Assistência médica simplificada para todos</h1>
+                <p class="text-lg md:text-xl mb-8 md:w-4/5 text-[#212529]">Os médicos da DoctorCare vão além dos sintomas para tratar a causa raiz de sua doença e proporcionar uma cura a longo prazo.</p>
+                <div class="text-center">
+                <button class="bg-[var(--praimary)] text-white px-6 py-3 rounded-full text-lg hover:bg-[var(--brand-green-hover)] flex items-center justify-center transition-all duration-200 gap-2 w-full sm:w-72">
+                <i class="ri-whatsapp-line"></i>
+                <a href="#contact">Agende sua consulta</a>
+                </button>
+                </div>
+             </div>
+
+             <!-- image -->
+             <div class="w-full md:w-1/3 flex justify-center md:justify-end heroimage">
+                <img src="/image/hero.png" alt="hero image" class="w-full object-cover">
+             </div>
+        </div>
+      </section>
+
+
+      <!-- stats section -->
+       <section class="container max-w-screen-xl mx-auto bg-[var(--brand-beige)] md:h-52 md:-mt-28 mt-0 rounded-lg shadow-lg stats-section">
+        <div class="p-8 pt-12 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 items-center justify-center">
+            <div class="text-center p-4 border-[var(--praimary)]  md:border-r border-b md:border-b-0">
+                <h4 class="font-bold text-5xl mb-1">+3.500</h4>
+                <p class="text-[var(--praimary)]">Pacientes atendidos</p>
+            </div>
+            <div class="text-center p-4 border-[var(--praimary)]  md:border-r border-b md:border-b-0">
+                <h4 class="font-bold text-5xl mb-1">+15</h4>
+                <p class="text-[var(--praimary)]">Especialistas disponíveis</p>
+            </div>
+            <div class="text-center p-4 rounded-md">
+                <h4 class="font-bold text-5xl mb-1">+10</h4>
+                <p class="text-[var(--praimary)]">Anos no mercado</p>
+            </div>
+        </div>
+       </section>
+
+
+       <!-- services section -->
+        <section id="services" class="md:py-20 py-12">
+            <div class="container max-w-screen-xl mx-auto p-4 text-center">
+               <div class="service-content">
+                <p class="text-[var(--praimary)] text-lg mb-4 mt-12">SERVIÇOS</p>
+                <h2 class="text-3xl md:text-5xl md:leading-snug font-bold sm:w-1/2 mx-auto mb-12 text-[var(--grrey-hade-line)]">Como podemos ajudá-lo a se sentir melhor?</h2>
+               </div>
+            </div>
+
+
+            <!-- inject services item into card -->
+         <div id="service-container" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 text-left mb-12 service-content">
+            <!-- cards will come -->
+         </div>
+        </section>
+
+        
+
+         <!-- about section -->
+          <section id="about" class="md:py-20 py-12 bg-[var(--brand-beige)]">
+            <div class="py-12 max-w-screen-xl container mx-auto px-4 flex flex-col md:flex-row items-center gap-12 justify-between ">
+                <div class="w-full md:w-1/2 mb-8 md:mb-0 about-saction">
+                    <img src="/image/about.png" alt="" class="w-full h-auto rounded-lg">
+                </div>
+
+                <div class="w-full md:w-1/2 md:pl-8 about-section">
+                    <h3 class="text-[var(--praimary)] font-bold text-sm mb-2.5">SOBRE NÓS</h3>
+                    <h2 class="font-bold text-3xl md:text-4xl text-headline mb-6 md:w-3/4">Entenda quem somos e por que existimos</h2>
+                    <p class="text-[#495057] leading-relaxed">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim. Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim. Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim. Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim. Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                </div>
+            </div>
+          </section>
+
+
+         <!-- Contact section -->
+          <section id="contact" class="md:py-20 py-12">
+            <div class="py-12 max-w-screen-xl container mx-auto px-4 flex flex-col md:flex-row-reverse items-center gap-12 justify-between ">
+                <div class="w-full md:w-1/2 mb-8 md:mb-0 about-saction">
+                    <img src="/image/contact.png" alt="" class="w-full h-auto rounded-lg">
+                </div>
+
+                <div class="w-full md:w-1/2 md:pl-8 about-section">
+                    
+                    <h2 class="font-bold text-3xl md:text-4xl text-headline mb-6 md:w-3/4 text-[#212529]">Entre em contato com a gente!</h2>
+                    <p class="text-[#495057]"><i class="ri-map-pin-line text-[var(--praimary)]"></i> Address: R. Amauri Souza, 346</p>
+                    <p class="text-[#495057]"><i class="ri-mail-line text-[var(--praimary)]"></i> Email: contato@doctorcare.com</p>
+                    
+                </div>
+            </div>
+          </section>
+
+          
+         <!-- footer section -->
+         <footer class="bg-[var(--praimary)] text-white py-6">
+            <div class="max-w-screen-xl container mx-auto px-4 flex py-8 flex-col sm:flex-row justify-between items-center gap-8 footer-container">
+                <div class="mr-8 text-xl">
+                    <a href="/" class="block text-4xl font-bold text-white mb-4">DoctorCare</a>
+                    <p class="text-sm mb-4 text-[#FFFAF1]">&copy; 2026 - DoctorCare.</p>
+                    <p class="text-sm mb-4 text-[#FFFAF1]">Todos os direitos reservados.</p>
+                </div>
+                <div class="flex space-x-5 mt-4 md:mt-0 items-center">
+                    <a href="#" class="text-white hover:text-gray-600">
+                        <i class="ri-instagram-line text-2xl"></i>
+                    </a>
+                    <a href="#" class="text-white hover:text-gray-600">
+                        <i class="ri-facebook-fill text-2xl"></i>
+                    </a>
+                    <a href="#" class="text-white hover:text-gray-600">
+                        <i class="ri-youtube-line text-2xl"></i>
+                    </a>
+                </div>
+            </div>
+        </footer>
+
+
+
+        <!-- js script tags -->
+         <script src="/js/app.js"></script>
+        <script src="js/service.js"></script>
+        <script src="https://unpkg.com/scrollreveal"></script>
+        <script src="/js/animation.js"></script>
+        
+  </body>
+</html
